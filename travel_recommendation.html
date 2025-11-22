@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travelog</title>
+  <link rel="stylesheet" href="travel_recommendation.css">
+</head>
+<body>
+  <div class="nav">
+    <ul>
+      <li><a href="travel_recommendation.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <input type="text" id="searchInput" placeholder="Search: temples, beaches, australia, japan, brazil"
+      oninput="searchData()"/>
+    </ul>
+  </div>
+  <div class="hero-content">
+    <div class="hero">
+          <h1 id="hero-heading">Explore Your Dream Destinations</h1>
+          <p>We are providing you with the world's best
+            destination recommendations for your happiest journey plans.
+          </p>
+          <button class="btn">BOOK NOW</button>
+    </div>
+    <div id="results"></div>
+  </div>
+<script src="travel_recommendation.js"></script>
+</body>
+</html>
